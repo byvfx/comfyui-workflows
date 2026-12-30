@@ -67,3 +67,7 @@ For your own image, move the Segment Anything points and the garbage boxes. They
 ---
 
 Made by [Brandon Young](https://byvfx.com/vfx/). I also make [Comfyless](https://github.com/byvfx/comfyless), an extension for ComfyUI.
+
+## License
+
+[MIT](LICENSE)
